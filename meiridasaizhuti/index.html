@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛主题大赛_今日黑r星大赛mrds_每日创意赛事平台</title>
+<meta name="description" content="每日大赛主题大赛是一个每日上线创意主题赛事的内容平台，今日黑r星大赛mrds汇聚摄影、绘画、音乐、文字与设计赛道，支持线上投稿、点赞互动与作品评选，为创作者提供持续展示与交流的机会。">
+<meta name="keywords" content="每日大赛主题大赛,今日黑r星大赛mrds,每日赛事,创意大赛,线上投稿,作品评选">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mrds-daily.org/">
+<meta property="og:title" content="每日大赛主题大赛_今日黑r星大赛mrds_每日创意赛事平台">
+<meta property="og:description" content="每日上线创意主题赛事，覆盖摄影、绘画、音乐、文字与设计赛道，支持投稿、点赞与评选互动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛主题大赛",
+  "alternateName": "今日黑r星大赛mrds",
+  "url": "https://www.mrds-daily.org/",
+  "description": "每日大赛主题大赛是每日上线创意主题赛事的内容平台，今日黑r星大赛mrds覆盖摄影、绘画、音乐、文字与设计赛道。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大赛主题大赛组委会",
+    "logo": "https://picsum.photos/seed/mrds-logo/200/200"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mrds-daily.org/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#14328f;
+  --accent:#f2a900;
+  --ink:#1b2233;
+  --ink-soft:#4a5568;
+  --line:#dde3ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,50,143,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:rgba(31,79,216,.18);}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:clamp(1.05rem,1.4vw,1.3rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;display:flex;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:500;font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,79,216,.10);color:var(--brand-deep);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#14328f 0%,#1f4fd8 55%,#3d74ff 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,169,0,.55),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem;font-weight:800;}
+.hero p.lead{font-size:clamp(.95rem,1.2vw,1.05rem);color:#dbe6ff;margin:0 0 1.4rem;max-width:46ch;}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2600;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,169,0,.35);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.85rem;color:#dbe6ff;margin-top:.6rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:.9rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#fff;}
+.stat small{color:#c7d7ff;font-size:.8rem;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand-deep);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);margin:0 0 .5rem;}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.4rem .95rem;border-radius:999px;
+  cursor:pointer;font-size:.88rem;font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+#searchBox{
+  flex:1 1 220px;min-width:180px;padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:#fff;
+}
+#searchBox:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.15);}
+.empty-tip{display:none;color:var(--ink-soft);padding:1rem;text-align:center;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,50,143,.18);}
+.card-media{position:relative;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,50,143,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin:0;flex:1;}
+.card-meta{font-size:.8rem;color:#7a869e;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px solid var(--line);padding-top:.6rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;cursor:pointer;
+  font-size:.83rem;color:var(--ink-soft);font-family:inherit;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.liked{background:rgba(31,79,216,.10);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+.icon-btn.saved{background:rgba(242,169,0,.14);border-color:var(--accent);color:#8a6100;font-weight:700;}
+
+/* article / info blocks */
+.panel{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.1rem,2.4vw,2rem);}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;}
+.two-col figure{margin:0;}
+.two-col figcaption{font-size:.83rem;color:var(--ink-soft);margin-top:.5rem;}
+.list-check{list-style:none;padding:0;margin:.8rem 0 0;}
+.list-check li{padding-left:1.6rem;position:relative;margin-bottom:.5rem;color:var(--ink-soft);}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line);}
+.timeline li{padding-left:2rem;position:relative;margin-bottom:1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.1rem;top:.5em;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline strong{color:var(--brand-deep);}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:0 8px 22px rgba(20,50,143,.10);}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";float:right;color:var(--brand);font-weight:700;}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem;}
+
+/* footer */
+.site-footer{background:#121a2e;color:#b9c4dc;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;margin:.2rem 0 .7rem;font-size:1rem;}
+.site-footer a{color:#b9c4dc;font-size:.9rem;display:inline-block;padding:.14rem 0;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8d9ab8;text-align:center;}
+
+/* toast / modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#121a2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:200;
+  transition:opacity .25s,transform .25s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,18,38,.55);display:none;align-items:center;justify-content:center;
+  z-index:150;padding:1rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;width:min(480px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand-deep);}
+.modal p{color:var(--ink-soft);font-size:.92rem;}
+.modal .close{margin-left:auto;display:block;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;cursor:pointer;font-size:1rem;}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,79,216,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;box-shadow:0 14px 30px rgba(20,50,143,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{border-radius:10px;padding:.7rem .8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">每日大赛<span>主题大赛</span></a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#events">今日赛事</a>
+      <a href="#tracks">赛事赛道</a>
+      <a href="#rules">参赛规则</a>
+      <a href="#judges">评选与评委</a>
+      <a href="#news">赛事资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">MRDS · 每日一赛 · 当日主题</span>
+          <h1>每日大赛主题大赛，今日黑r星大赛mrds 正在征集中</h1>
+          <p class="lead">
+            每天一个主题，每天一次机会。每日大赛主题大赛把摄影、绘画、音乐、文字与设计五条赛道放在同一个当天赛题下，
+            创作者只要完成线上投稿，就能进入当日的作品池接受点赞与交叉评选。今日黑r星大赛mrds 面向所有愿意动手的人开放，
+            不设门槛，只看完成度与主题表达。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#events">查看今日主题</a>
+            <button class="btn btn-ghost" id="submitBtn">我要投稿</button>
+          </div>
+        </div>
+        <figure class="hero-card">
+          <img src="https://picsum.photos/seed/mrds-hero-daily/900/560" alt="每日大赛主题大赛今日黑r星大赛mrds线上作品池主视觉" width="900" height="560" loading="lazy">
+          <figcaption>今日主题作品池实时更新：每日大赛主题大赛的稿件在当日 24 点整关闭通道。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="平台运行数据">
+        <div class="stat"><b>365</b><small>每年主题场次</small></div>
+        <div class="stat"><b>5</b><small>参赛赛道分类</small></div>
+        <div class="stat"><b>24h</b><small>当日投稿窗口</small></div>
+        <div class="stat"><b>0</b><small>报名费用</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日赛事 + 筛选 -->
+  <section id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>今日黑r星大赛mrds 作品池</h2>
+        <p>下面是当前场次正在接受点赞的作品。你可以用赛道标签筛选，也可以在搜索框里输入关键词，快速定位你想看的作品与作者。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input id="searchBox" type="search" placeholder="搜索作品标题、作者或主题词…" aria-label="搜索作品">
+        <button class="tag-btn active" data-tag="all">全部赛道</button>
+        <button class="tag-btn" data-tag="摄影">摄影</button>
+        <button class="tag-btn" data-tag="绘画">绘画</button>
+        <button class="tag-btn" data-tag="音乐">音乐</button>
+        <button class="tag-btn" data-tag="文字">文字</button>
+        <button class="tag-btn" data-tag="设计">设计</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="摄影" data-title="晨光里的第柒号站台 陈屿 每日大赛主题大赛">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p1/640/400" alt="摄影赛道作品晨光里的第柒号站台，每日大赛主题大赛当日投稿" loading="lazy" width="640" height="400">
+            <span class="badge">摄影 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>晨光里的第柒号站台</h3>
+            <p>以通勤清晨为线索，把站台上三束侧光叠成层次，回应今日主题中“开场”的命题。作者用一次快门完成整日叙事。</p>
+            <div class="card-meta"><span>作者：陈屿</span><span>编号 D-1203</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128"><span>♥</span><span class="num">128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="绘画" data-title="蓝色屋脊 苏晏 今日黑r星大赛mrds">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p2/640/400" alt="绘画赛道作品蓝色屋脊，今日黑r星大赛mrds参赛手绘作品" loading="lazy" width="640" height="400">
+            <span class="badge">绘画 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝色屋脊</h3>
+            <p>水粉手绘，沿旧城屋顶的切线构图，大面积蓝灰中留一处暖光，把“开场”理解成一天中第一个被照亮的窗。</p>
+            <div class="card-meta"><span>作者：苏晏</span><span>编号 D-1207</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96"><span>♥</span><span class="num">96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-title="三分钟的开场白 何景 每日大赛主题大赛原声">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p3/640/400" alt="音乐赛道作品三分钟的开场白，每日大赛主题大赛原声投稿封面" loading="lazy" width="640" height="400">
+            <span class="badge">音乐 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟的开场白</h3>
+            <p>三段式原声小品，前八小节只用钢琴低音推进，中段加入环境采样，结尾留白两秒，作为今日主题的听觉注解。</p>
+            <div class="card-meta"><span>作者：何景</span><span>编号 D-1211</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74"><span>♥</span><span class="num">74</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="文字" data-title="我把闹钟拆了之后 林昭 每日大赛主题大赛">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p4/640/400" alt="文字赛道作品我把闹钟拆了之后，每日大赛主题大赛短篇投稿" loading="lazy" width="640" height="400">
+            <span class="badge">文字 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>我把闹钟拆了之后</h3>
+            <p>八百字微型散文，从拆闹钟的动作写到重新定义“起床”，语气克制，结尾一句收得干净，是今日主题下完成度较高的一篇。</p>
+            <div class="card-meta"><span>作者：林昭</span><span>编号 D-1215</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="61"><span>♥</span><span class="num">61</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-title="开场页面的十六种可能 郑岐 今日黑r星大赛mrds">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p5/640/400" alt="设计赛道作品开场页面的十六种可能，今日黑r星大赛mrds平面作品" loading="lazy" width="640" height="400">
+            <span class="badge">设计 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>开场页面的十六种可能</h3>
+            <p>用同一组网格做十六种版式变体，统一字重与留白规则，把赛题当成一次版式训练，也是设计赛道当日的示范稿件。</p>
+            <div class="card-meta"><span>作者：郑岐</span><span>编号 D-1219</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88"><span>♥</span><span class="num">88</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="摄影" data-title="窗台上的水汽 白砻 每日大赛主题大赛">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p6/640/400" alt="摄影赛道作品窗台上的水汽，每日大赛主题大赛静物类投稿" loading="lazy" width="640" height="400">
+            <span class="badge">摄影 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>窗台上的水汽</h3>
+            <p>微距拍摄，利用窗面凝结的水珠折射室内灯光，画面只保留一条对角线，用最少的元素说明“一天刚开始”的状态。</p>
+            <div class="card-meta"><span>作者：白砻</span><span>编号 D-1222</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="57"><span>♥</span><span class="num">57</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="绘画" data-title="墨色车厢 周岐山 今日黑r星大赛mrds">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p7/640/400" alt="绘画赛道作品墨色车厢，今日黑r星大赛mrds水墨投稿" loading="lazy" width="640" height="400">
+            <span class="badge">绘画 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>墨色车厢</h3>
+            <p>水墨小品，用三叠干湿对比处理车厢内的挤压感，人物只用剪影交代，符合今日主题中“人群尚未散开”的瞬间。</p>
+            <div class="card-meta"><span>作者：周岐山</span><span>编号 D-1226</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="45"><span>♥</span><span class="num">45</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-title="纸质签到卡再设计 乔亦 每日大赛主题大赛">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/mrds-p8/640/400" alt="设计赛道作品纸质签到卡再设计，每日大赛主题大赛品牌设计投稿" loading="lazy" width="640" height="400">
+            <span class="badge">设计 · 今日主题</span>
+          </div>
+          <div class="card-body">
+            <h3>纸质签到卡再设计</h3>
+            <p>把常见的签到卡重做成一枚可折叠小票，正面编号、背面留作者手写区域，兼具功能与仪式感，符合实用类赛题的取向。</p>
+            <div class="card-meta"><span>作者：乔亦</span><span>编号 D-1230</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="39"><span>♥</span><span class="num">39</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="#events">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词再试试。</p>
+    </div>
+  </section>
+
+  <!-- 赛道 -->
+  <section id="tracks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>五条赛道，同一个当天赛题</h2>
+        <p>每日大赛主题大赛不按季度分批，而是每天更新主题。今日黑r星大赛mrds 的赛题描述固定发布在页面顶部，五条赛道共享同一份命题说明，你只需要选择最适合自己的那一栏。</p>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="card-body">
+          <h3>摄影赛道</h3>
+          <p>单张或组图，允许轻量后期，不接受合成。评审更看重画面与主题之间的那层关系，而不是器材参数。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>绘画赛道</h3>
+          <p>手绘、数字绘画均可，需保留创作过程记录。草稿阶段的取舍同样是评分项，因此别急着把中间稿删掉。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>音乐赛道</h3>
+          <p>原创或改编，时长控制在三分钟以内。允许使用环境采样，但需要在投稿说明里标注采样来源。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>文字赛道</h3>
+          <p>八百至一千二百字的短篇，体裁不限。评分侧重语言密度与结尾的完成度，避免为了字数堆砌。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>设计赛道</h3>
+          <p>海报、包装、界面与版式均可投稿。要求提供一页设计说明，交代网格、字阶与配色决策。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 规则与流程 -->
+  <section id="rules">
+    <div class="wrap">
+      <div class="panel two-col">
+        <div>
+          <h2>参赛规则与评选流程</h2>
+          <p>每日大赛主题大赛的流程很短：当天 0 点发布赛题，24 点关闭投稿，次日公布点赞与评委交叉评选结果。今日黑r星大赛mrds 的评审团由常驻评委与当日值场评委组成，值场评委每天轮换，避免风格固化。</p>
+          <ul class="list-check">
+            <li>一人一日可投三件，同一赛道不超过两件。</li>
+            <li>作品必须为本人原创，改编需注明来源与授权状态。</li>
+            <li>点赞权重占三成，评委交叉评分占七成，逾期投稿不参与当日排名。</li>
+            <li>当日上榜作品自动进入月度复盘池，需作者同意后参与合集展示。</li>
+            <li>任何涉及侵权或抄袭的投稿，取消当季参赛资格并撤下作品。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/mrds-rules-flow/760/560" alt="每日大赛主题大赛参赛流程与评选环节示意配图" loading="lazy" width="760" height="560" style="border-radius:14px;">
+          <figcaption>从发布赛题到公布结果，一个赛段只需要 24 小时。</figcaption>
+        </figure>
+      </div>
+
+      <ol class="timeline panel" style="margin-top:1.6rem;">
+        <li><strong>00:00 发布赛题</strong> — 今日主题与三条提示词同时上线，页面顶部同步更新。</li>
+        <li><strong>00:00—24:00 投稿窗口</strong> — 选择赛道、填写说明、上传文件，系统即时生成作品编号。</li>
+        <li><strong>投稿后即时互动</strong> — 作品进入当日作品池，可被点赞、收藏与复制链接分享。</li>
+        <li><strong>次日 10:00 评委交叉评分</strong> — 常驻评委与值场评委分别打分，取加权结果。</li>
+        <li><strong>次日 20:00 公布当日榜</strong> — 每条赛道前三名进入月度复盘池与专题展示。</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 评委 -->
+  <section id="judges">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常驻评委与值场评委</h2>
+        <p>评委名单每日轮换，以下为本周在榜的常驻成员。他们会为当日作品写一句评语，评语会直接出现在作品卡详情中。</p>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="card-media"><img src="https://picsum.photos/seed/mrds-j1/640/420" alt="每日大赛主题大赛常驻评委陈沐的肖像照" loading="lazy" width="640" height="420"><span class="badge">摄影 · 常驻</span></div>
+          <div class="card-body"><h3>陈沐</h3><p>影像编辑，专注城市题材。评分偏好：宁可欠曝，也不要多余的层次。</p>
+            <div class="card-actions"><button class="icon-btn copy-btn" data-link="#judges">复制链接</button></div></div></div>
+        <div class="card"><div class="card-media"><img src="https://picsum.photos/seed/mrds-j2/640/420" alt="今日黑r星大赛mrds常驻评委苏曼的肖像照" loading="lazy" width="640" height="420"><span class="badge">绘画 · 常驻</span></div>
+          <div class="card-body"><h3>苏曼</h3><p>插画作者，任教于美院。评分偏好：留白比填满更难，也更有说服力。</p>
+            <div class="card-actions"><button class="icon-btn copy-btn" data-link="#judges">复制链接</button></div></div></div>
+        <div class="card"><div class="card-media"><img src="https://picsum.photos/seed/mrds-j3/640/420" alt="每日大赛主题大赛音乐赛道评委何墨的肖像照" loading="lazy" width="640" height="420"><span class="badge">音乐 · 值场</span></div>
+          <div class="card-body"><h3>何墨</h3><p>独立音乐制作人。评分偏好：听前八秒就知道作者有没有想清楚。</p>
+            <div class="card-actions"><button class="icon-btn copy-btn" data-link="#judges">复制链接</button></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>赛事资讯与主题解析</h2>
+        <p>每日大赛主题大赛的赛题出题思路、上一场复盘与作者访谈都收在这一栏。今日黑r星大赛mrds 每周会把高分作品的共同问题整理成一篇短解析，帮助下一场投稿少走弯路。</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="card-body">
+          <h3>主题“开场”的三条常见理解</h3>
+          <p>最常见的误读是把开场写成“开始录制”，结果画面与主题没有必然联系。更稳的处理是给出一个具体的时间断面：第一班车、第一盏灯、第一句话。评委在点评中反复提到，越具体的断面越容易得分。</p>
+          <div class="card-meta"><span>赛事解析</span><span>2026 年 12 月</span></div>
+          <div class="card-actions"><button class="icon-btn like-btn" data-count="52"><span>♥</span><span class="num">52</span></button><button class="icon-btn save-btn">☆ 收藏</button></div>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>上一场“旧物新用”复盘</h3>
+          <p>上一场共收到 612 件投稿，其中设计赛道作品占比最高。得分前列的作品有一个共同点：都提供了清晰的制作过程，而不是只交一张成品图。这说明在每日赛制下，过程说明已经成为区分度来源。</p>
+          <div class="card-meta"><span>场次复盘</span><span>2026 年 12 月</span></div>
+          <div class="card-actions"><button class="icon-btn like-btn" data-count="46"><span>♥</span><span class="num">46</span></button><button class="icon-btn save-btn">☆ 收藏</button></div>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>作者访谈：连续三十天的坚持</h3>
+          <p>作者周岐山已连续三十天在今日黑r星大赛mrds 投稿，其中十九天进入当日榜。他的做法是前一晚先确定一个物象，第二天只解决构图与前期的两个问题，不让选题占用创作时间。</p>
+          <div class="card-meta"><span>作者访谈</span><span>2026 年 12 月</span></div>
+          <div class="card-actions"><button class="icon-btn like-btn" data-count="41"><span>♥</span><span class="num">41</span></button><button class="icon-btn save-btn">☆ 收藏</button></div>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>点赞机制的两处调整</h3>
+          <p>从本场开始，点赞权重不再按绝对数线性累加，而是采用上限封顶的方式，避免早期冲高影响公平。同时新增“收藏”作为次要参考指标，收藏数会显示在作品卡上，方便后续专题挑选。</p>
+          <div class="card-meta"><span>规则更新</span><span>2026 年 12 月</span></div>
+          <div class="card-actions"><button class="icon-btn like-btn" data-count="37"><span>♥</span><span class="num">37</span></button><button class="icon-btn save-btn">☆ 收藏</button></div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于每日大赛主题大赛与今日黑r星大赛mrds 的投稿、评选与版权，这里整理了最常被问到的几组问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>每天都能投稿吗？错过当天的主题怎么办？</summary>
+          <p>可以。每日大赛主题大赛每天 0 点更新赛题，24 点关闭当日通道。如果错过了当天，第二天会有新的主题，旧主题不再接受补投，但作者可以自己保存过程稿，等遇到相近命题时再提交。</p>
+        </details>
+        <details>
+          <summary>点赞和评委评分的关系是什么？</summary>
+          <p>点赞占总评三成，采用封顶算法，防止早期刷量；评委交叉评分占七成，由常驻评委与值场评委分别打分后加权。收藏数不计入排名，但会在作品卡上展示，作为专题挑选的参考。</p>
+        </details>
+        <details>
+          <summary>投稿作品的版权归谁？</summary>
+          <p>版权始终归作者本人。投稿即表示允许平台在赛事相关页面展示作品与作者署名信息；如进入月度复盘池，需要作者单独确认后才参与合集与专题展示。</p>
+        </details>
+        <details>
+          <summary>一个人一天能投几件作品？</summary>
+          <p>每天最多三件，同一赛道不超过两件。多投并不会提升入选概率，反而会拉低单件的打磨程度，建议把时间集中在一件完成度最高的作品上。</p>
+        </details>
+        <details>
+          <summary>作品被判定抄袭会如何处理？</summary>
+          <p>一旦确认存在抄袭或未经授权的改编，作品立即撤下，取消当季参赛资格，并关闭当月投稿权限。原作者可通过页面右下角的投稿入口之外的反馈渠道提交申诉材料。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大赛主题大赛</h4>
+        <p style="font-size:.9rem;margin:0;">今日黑r星大赛mrds 是每日大赛主题大赛的在线场次名称。平台每天发布一个创意主题，五条赛道同步开放投稿，24 小时完成从创作到评选的完整闭环。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#events">今日赛事</a><br>
+        <a href="#tracks">赛事赛道</a><br>
+        <a href="#rules">参赛规则</a><br>
+        <a href="#judges">评选与评委</a><br>
+        <a href="#news">赛事资讯</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#events">查看当日主题</a><br>
+        <a href="#rules">了解投稿流程</a><br>
+        <a href="#news">阅读主题解析</a><br>
+        <a href="#faq">查看常见问题</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 每日大赛主题大赛 · 今日黑r星大赛mrds · 每日一赛，当日主题，线上投稿与评选。</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">投稿分三步：选择赛道、填写作品说明、上传文件。系统会即时生成作品编号，上传后作品进入当日作品池，可被点赞与收藏。每日大赛主题大赛 24 点整关闭当日通道，今日黑r星大赛mrds 的作品请在关闭前完成上传。</p>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 点赞
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var num=like.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');num.textContent=n-1;
+      }else{
+        like.classList.add('liked');num.textContent=n+1;showToast('已为这件作品点赞');
+      }
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');save.textContent='☆ 收藏';showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');save.textContent='★ 已收藏';showToast('已加入收藏夹');
+      }
+      return;
+    }
+    var copy=e.target.closest('.copy-btn');
+    if(copy){
+      var link=location.origin+location.pathname+copy.getAttribute('data-link');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        showToast('链接已准备：'+link);
+      }
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var searchBox=document.getElementById('searchBox');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=searchBox.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=(currentTag==='all')||(card.getAttribute('data-tag')===currentTag);
+      var text=(card.getAttribute('data-title')+' '+card.querySelector('p').textContent).toLowerCase();
+      var qOk=(q==='')||(text.indexOf(q)>-1);
+      if(tagOk&&qOk){card.style.display='';shown++;}
+      else{card.style.display='none';}
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+  searchBox.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 投稿入口弹窗
+  var mask=document.getElementById('modalMask');
+  function openModal(title,body){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalBody').textContent=body;
+    mask.classList.add('open');
+  }
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','投稿分三步：选择赛道、填写作品说明、上传文件。系统会即时生成作品编号，上传后作品进入当日作品池，可被点赞与收藏。每日大赛主题大赛 24 点整关闭当日通道，今日黑r星大赛mrds 的作品请在关闭前完成上传。');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){if(e.target===mask){mask.classList.remove('open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){mask.classList.remove('open');}});
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  });
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
